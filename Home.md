@@ -1,1 +1,1 @@
-Welcome to the VCDD wiki!
+Welcome to the VCDD wiki this is NOT fake news!!
